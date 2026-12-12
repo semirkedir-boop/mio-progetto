@@ -6,3 +6,17 @@ body {
   padding: 0 16px;                /* spazio ai lati, utile sul telefono */
   line-height: 1.5;               /* spazio tra le righe */
 }
+
+/* Stile per il pulsante ciao */
+#btnCiao {
+  background-color: yellow;       /* colore di sfondo giallo */
+  color: black;                   /* colore del testo nero per leggibilità */
+  border: none;                   /* nessun bordo */
+  padding: 10px 20px;             /* spazio interno */
+  border-radius: 4px;             /* angoli arrotondati */
+  cursor: pointer;                /* cursore a forma di mano */
+}
+
+#btnCiao:hover {
+  background-color: #e6e600;      /* giallo più scuro al passaggio del mouse */
+}
